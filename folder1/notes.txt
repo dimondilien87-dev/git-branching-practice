@@ -1,1 +1,1 @@
-Initial text in file1
+Version from newbranch
